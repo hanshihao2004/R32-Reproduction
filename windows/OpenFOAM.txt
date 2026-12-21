@@ -1,0 +1,85 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2606                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : _481094f-20260618 OPENFOAM=2606 version=2606
+Arch   : "LSB;label=32;scalar=64"
+Exec   : surfaceCheck -checkSelfIntersection release/models/fluid.stl
+Date   : Dec 14 2026
+Time   : 15:31:05
+Host   : markHanLaptop
+PID    : 2725
+I/O    : uncollated
+Case   : /home/han123/Polymer-ReactorLab
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+memory pool : not available
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+
+--> FOAM Warning : allowSystemOperations : Allowing user-supplied system call operations.
+                   This can be a security risk if running untrusted cases
+                   through e.g. 'coded' on-the-fly-compilation functionality.
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Reading surface from "release/models/fluid.stl" ...
+
+Statistics:
+Triangles    : 71920 in 1 region(s)
+Vertices     : 34030
+Bounding Box : (-38.425 -25 -39.115) (38.425 12.5 124.314)
+
+Index	Region	Size
+-----	------	----
+0	patch0	71920
+
+
+Surface has no illegal triangles.
+
+Triangle quality (equilateral=1, collapsed=0):
+    0 .. 0.05  : 0.256674
+    0.05 .. 0.1  : 0.0505006
+    0.1 .. 0.15  : 0.0321468
+    0.15 .. 0.2  : 0.032411
+    0.2 .. 0.25  : 0.00917686
+    0.25 .. 0.3  : 0.0480117
+    0.3 .. 0.35  : 0.00518632
+    0.35 .. 0.4  : 0.00895439
+    0.4 .. 0.45  : 0.0155172
+    0.45 .. 0.5  : 0.0174638
+    0.5 .. 0.55  : 0.0107481
+    0.55 .. 0.6  : 0.00821746
+    0.6 .. 0.65  : 0.136235
+    0.65 .. 0.7  : 0.128796
+    0.7 .. 0.75  : 0.135873
+    0.75 .. 0.8  : 0.0947024
+    0.8 .. 0.85  : 0.00440768
+    0.85 .. 0.9  : 0.00148776
+    0.9 .. 0.95  : 0.00123749
+    0.95 .. 1  : 0.0022525
+
+    min 9.78583e-11 for triangle 47821
+    max 1 for triangle 13640
+
+Edges:
+    min 0.000244141 for edge 30 points (-8.435 -12.3931 108.446)(-8.435 -12.3931 108.446)
+    max 25.1731 for edge 75997 points (25.45 12.4845 -3.2)(25.45 -12.4845 0)
+
+Checking for points less than 1e-6 of bounding box ((76.85 37.5 163.429) metre) apart.
+Found 0 nearby points.
+
+Surface is closed. All edges connected to two faces.
+
+Number of unconnected parts : 1
+
+Number of zones (connected area with consistent normal) : 1
+
+Checking self-intersection.
+Surface is self-intersecting at 421 locations.
+Writing intersection points to "selfInterPoints.obj"
+
+
+End
+

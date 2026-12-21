@@ -1,0 +1,70 @@
+reversed 0 maxmove 0.01400000000000317
+reversed 0 maxmove 0.014000000000002864
+reversed 0 maxmove 0.014000000000000382
+reversed 0 maxmove 0.014000000000000441
+reversed 0 maxmove 0.014000000000002944
+reversed 0 maxmove 0.014000000000001485
+reversed 0 maxmove 0.014000000000000066
+reversed 0 maxmove 0.014000000000000066
+reversed 0 maxmove 0.006300226847319124
+reversed 0 maxmove 0.014000000000006493
+trial/cutaway.stl faces=34442 closed_valid=1 intersects=0
+Surface has no illegal triangles.
+    min 4.82062e-10 for triangle 25655
+    min 0.0243671 for edge 19524 points (13.4293 -0.0130179 72.9116)(13.4267 -0.0369526 72.9078)
+Surface is closed. All edges connected to two faces.
+Surface is not self-intersecting
+trial/empty_fluid.stl faces=39548 closed_valid=1 intersects=0
+Surface has no illegal triangles.
+    min 0.000165226 for triangle 150
+    min 0.0740051 for edge 417 points (-1.82483 0.817577 159.374)(-1.79417 0.884626 159.367)
+Surface is closed. All edges connected to two faces.
+Surface is not self-intersecting
+trial/empty_reactor.stl faces=74476 closed_valid=1 intersects=0
+Surface has no illegal triangles.
+    min 7.80751e-05 for triangle 288
+    min 0.0649947 for edge 69710 points (-23.4252 -17.5181 -31.6904)(-23.4251 -17.5567 -31.7427)
+Surface is closed. All edges connected to two faces.
+Surface is not self-intersecting
+trial/fins.stl faces=120 closed_valid=1 intersects=0
+Surface has no illegal triangles.
+    min 0.000390323 for triangle 15
+    min 0.325724 for edge 69 points (19.2591 10.5613 -3.19965)(18.9771 10.3983 -3.199)
+Surface is closed. All edges connected to two faces.
+Surface is not self-intersecting
+trial/fluid.stl faces=63420 closed_valid=1 intersects=0
+Surface has no illegal triangles.
+    min 2.26474e-08 for triangle 30766
+    min 0.0740051 for edge 373 points (-1.82483 0.817577 119.288)(-1.79417 0.884626 119.282)
+Surface is closed. All edges connected to two faces.
+Surface is not self-intersecting
+trial/large.stl faces=1792 closed_valid=1 intersects=0
+Surface has no illegal triangles.
+    min 2.07726e-08 for triangle 1091
+    min 0.152637 for edge 1432 points (9.31179 -8.33353 10.1766)(9.3979 -8.24156 10.2627)
+Surface is closed. All edges connected to two faces.
+Surface is not self-intersecting
+trial/reactor.stl faces=98506 closed_valid=1 intersects=0
+Surface has no illegal triangles.
+    min 2.09042e-08 for triangle 24085
+    min 0.0652126 for edge 88452 points (28.4248 -17.0335 -31.446)(28.4259 -17.0984 -31.4519)
+Surface is closed. All edges connected to two faces.
+Surface is not self-intersecting
+trial/shell.stl faces=74474 closed_valid=1 intersects=0
+Surface has no illegal triangles.
+    min 7.80761e-05 for triangle 219
+    min 0.0652126 for edge 48972 points (28.4248 -17.0335 -31.446)(28.4259 -17.0984 -31.4519)
+Surface is closed. All edges connected to two faces.
+Surface is not self-intersecting
+trial/small.stl faces=988 closed_valid=1 intersects=0
+Surface has no illegal triangles.
+    min 1.92166e-08 for triangle 621
+    min 0.152873 for edge 57 points (-9.31166 -8.33333 4.70906)(-9.39802 -8.24125 4.62285)
+Surface is closed. All edges connected to two faces.
+Surface is not self-intersecting
+trial/stack.stl faces=22584 closed_valid=1 intersects=0
+Surface has no illegal triangles.
+    min 1.92244e-08 for triangle 4289
+    min 0.152635 for edge 14435 points (-35.2368 8.33353 39.948)(-35.3229 8.24156 40.0341)
+Surface is closed. All edges connected to two faces.
+Surface is not self-intersecting
