@@ -1,0 +1,8 @@
+FoamFile { version 2.0; format ascii; class dictionary; object fvSolution; }
+solvers {
+ theta {solver PBiCGStab; preconditioner DILU; tolerance 1e-10; relTol 0.03;}
+ p {solver GAMG; smoother GaussSeidel; tolerance 1e-10; relTol 0.03; nFinestSweeps 2;}
+ U {solver smoothSolver; smoother symGaussSeidel; tolerance 1e-11; relTol 0.05;}
+}
+SIMPLE {nNonOrthogonalCorrectors 0; }
+relaxationFactors {fields {p 0.2;} equations {U 0.86;}}

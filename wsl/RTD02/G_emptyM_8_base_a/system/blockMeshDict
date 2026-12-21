@@ -1,0 +1,5 @@
+FoamFile { version 2.0; format ascii; class dictionary; object blockMeshDict; }
+scale 0.001;
+vertices ((-42 -28 -42)(42 -28 -42)(42 16 -42)(-42 16 -42)(-42 -28 168)(42 -28 168)(42 16 168)(-42 16 168));
+blocks (hex (0 1 2 3 4 5 6 7) (92 49 231) simpleGrading (1 1 1));
+boundary ();

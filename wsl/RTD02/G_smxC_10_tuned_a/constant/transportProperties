@@ -1,0 +1,3 @@
+FoamFile { version 2.0; format ascii; class dictionary; object transportProperties; }
+transportModel Newtonian; nu 1.004e-6; DT 1.89e-9;
+beta -0.0014936886395511921; TRef 0; Pr 531.2169312169312; Prt 1;
