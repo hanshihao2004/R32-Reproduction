@@ -1,6 +1,6 @@
 """Restore one or more R32 archives in a new directory, using Python 3.12+."""
 from pathlib import Path
-import argparse, hashlib, json, os, subprocess, tarfile, gzip
+import posixpath, argparse, hashlib, json, os, subprocess, tarfile, gzip
 from contextlib import ExitStack
 
 ROOT = Path(__file__).resolve().parent
@@ -55,7 +55,7 @@ def restore(group, args):
                     raise ValueError(item.name)
                 size,sha,link = expected[item.name]
                 if link:
-                    ref = os.path.normpath(os.path.join(os.path.dirname(item.name),link))
+                    ref = posixpath.normpath(posixpath.join(posixpath.dirname(item.name),link))
                     if not item.issym() or item.linkname != link or expected[ref][:2] != (size,sha):
                         raise ValueError(item.name)
                 elif item.isreg() or item.islnk():
@@ -92,3 +92,4 @@ if __name__ == '__main__':
     args=parser.parse_args()
     for group in args.groups or ['reports','windows','wsl']:
         restore(group,args)
+
